@@ -1,0 +1,938 @@
+[
+  {
+    "id": 1,
+    "teams": "墨西哥 vs 南非",
+    "venue": "MetLife Stadium, New York/New Jersey",
+    "date": "6月12日",
+    "time": "03:00",
+    "group": "A",
+    "status": "upcoming"
+  },
+  {
+    "id": 2,
+    "teams": "韩国 vs 捷克",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "date": "6月12日",
+    "time": "10:00",
+    "group": "A",
+    "status": "upcoming"
+  },
+  {
+    "id": 3,
+    "teams": "加拿大 vs 波斯尼亚和黑塞哥维那",
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "date": "6月13日",
+    "time": "03:00",
+    "group": "B",
+    "status": "upcoming"
+  },
+  {
+    "id": 4,
+    "teams": "美国 vs 巴拉圭",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "6月13日",
+    "time": "09:00",
+    "group": "D",
+    "status": "upcoming"
+  },
+  {
+    "id": 5,
+    "teams": "卡塔尔 vs 瑞士",
+    "venue": "BC Place, Vancouver",
+    "date": "6月14日",
+    "time": "03:00",
+    "group": "B",
+    "status": "upcoming"
+  },
+  {
+    "id": 6,
+    "teams": "巴西 vs 摩洛哥",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "6月14日",
+    "time": "06:00",
+    "group": "C",
+    "status": "upcoming"
+  },
+  {
+    "id": 7,
+    "teams": "海地 vs 苏格兰",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "6月14日",
+    "time": "09:00",
+    "group": "C",
+    "status": "upcoming"
+  },
+  {
+    "id": 8,
+    "teams": "澳大利亚 vs 土耳其",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "6月14日",
+    "time": "12:00",
+    "group": "D",
+    "status": "upcoming"
+  },
+  {
+    "id": 9,
+    "teams": "德国 vs 库拉索岛",
+    "venue": "Lumen Field, Seattle",
+    "date": "6月15日",
+    "time": "01:00",
+    "group": "E",
+    "status": "upcoming"
+  },
+  {
+    "id": 10,
+    "teams": "荷兰 vs 日本",
+    "venue": "NRG Stadium, Houston",
+    "date": "6月15日",
+    "time": "04:00",
+    "group": "F",
+    "status": "upcoming"
+  },
+  {
+    "id": 11,
+    "teams": "象牙海岸 vs 厄瓜多尔",
+    "venue": "Estadio Azteca, Mexico City",
+    "date": "6月15日",
+    "time": "07:00",
+    "group": "E",
+    "status": "upcoming"
+  },
+  {
+    "id": 12,
+    "teams": "瑞典 vs 突尼斯",
+    "venue": "BMO Field, Toronto",
+    "date": "6月15日",
+    "time": "10:00",
+    "group": "F",
+    "status": "upcoming"
+  },
+  {
+    "id": 13,
+    "teams": "西班牙 vs 佛得角",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "6月16日",
+    "time": "00:00",
+    "group": "H",
+    "status": "upcoming"
+  },
+  {
+    "id": 14,
+    "teams": "比利时 vs 埃及",
+    "venue": "Gillette Stadium, Foxborough",
+    "date": "6月16日",
+    "time": "03:00",
+    "group": "G",
+    "status": "upcoming"
+  },
+  {
+    "id": 15,
+    "teams": "沙特阿拉伯 vs 乌拉圭",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "6月16日",
+    "time": "06:00",
+    "group": "H",
+    "status": "upcoming"
+  },
+  {
+    "id": 16,
+    "teams": "伊朗 vs 新西兰",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "6月16日",
+    "time": "09:00",
+    "group": "G",
+    "status": "upcoming"
+  },
+  {
+    "id": 17,
+    "teams": "法国 vs 塞内加尔",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "6月17日",
+    "time": "03:00",
+    "group": "I",
+    "status": "upcoming"
+  },
+  {
+    "id": 18,
+    "teams": "伊拉克 vs 挪威",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "6月17日",
+    "time": "06:00",
+    "group": "I",
+    "status": "upcoming"
+  },
+  {
+    "id": 19,
+    "teams": "阿根廷 vs 阿尔及利亚",
+    "venue": "Raymond James Stadium, Tampa",
+    "date": "6月17日",
+    "time": "09:00",
+    "group": "J",
+    "status": "upcoming"
+  },
+  {
+    "id": 20,
+    "teams": "奥地利 vs 约旦",
+    "venue": "BC Place, Vancouver",
+    "date": "6月17日",
+    "time": "12:00",
+    "group": "J",
+    "status": "upcoming"
+  },
+  {
+    "id": 21,
+    "teams": "葡萄牙 vs 刚果民主共和国",
+    "venue": "Lumen Field, Seattle",
+    "date": "6月18日",
+    "time": "01:00",
+    "group": "K",
+    "status": "upcoming"
+  },
+  {
+    "id": 22,
+    "teams": "英格兰 vs 克罗地亚",
+    "venue": "NRG Stadium, Houston",
+    "date": "6月18日",
+    "time": "04:00",
+    "group": "L",
+    "status": "upcoming"
+  },
+  {
+    "id": 23,
+    "teams": "加纳 vs 巴拿马",
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "date": "6月18日",
+    "time": "07:00",
+    "group": "L",
+    "status": "upcoming"
+  },
+  {
+    "id": 24,
+    "teams": "乌兹别克斯坦 vs 哥伦比亚",
+    "venue": "MetLife Stadium, New York/New Jersey",
+    "date": "6月18日",
+    "time": "10:00",
+    "group": "K",
+    "status": "upcoming"
+  },
+  {
+    "id": 25,
+    "teams": "捷克 vs 南非",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "6月19日",
+    "time": "00:00",
+    "group": "A",
+    "status": "upcoming"
+  },
+  {
+    "id": 26,
+    "teams": "瑞士 vs 波斯尼亚和黑塞哥维那",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "6月19日",
+    "time": "03:00",
+    "group": "B",
+    "status": "upcoming"
+  },
+  {
+    "id": 27,
+    "teams": "加拿大 vs 卡塔尔",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "6月19日",
+    "time": "06:00",
+    "group": "B",
+    "status": "upcoming"
+  },
+  {
+    "id": 28,
+    "teams": "墨西哥 vs 韩国",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "date": "6月19日",
+    "time": "09:00",
+    "group": "A",
+    "status": "upcoming"
+  },
+  {
+    "id": 29,
+    "teams": "美国 vs 澳大利亚",
+    "venue": "Gillette Stadium, Foxborough",
+    "date": "6月20日",
+    "time": "03:00",
+    "group": "D",
+    "status": "upcoming"
+  },
+  {
+    "id": 30,
+    "teams": "苏格兰 vs 摩洛哥",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "6月20日",
+    "time": "06:00",
+    "group": "C",
+    "status": "upcoming"
+  },
+  {
+    "id": 31,
+    "teams": "巴西 vs 海地",
+    "venue": "Estadio Azteca, Mexico City",
+    "date": "6月20日",
+    "time": "08:30",
+    "group": "C",
+    "status": "upcoming"
+  },
+  {
+    "id": 32,
+    "teams": "土耳其 vs 巴拉圭",
+    "venue": "BC Place, Vancouver",
+    "date": "6月20日",
+    "time": "11:00",
+    "group": "D",
+    "status": "upcoming"
+  },
+  {
+    "id": 33,
+    "teams": "荷兰 vs 瑞典",
+    "venue": "Lumen Field, Seattle",
+    "date": "6月21日",
+    "time": "01:00",
+    "group": "F",
+    "status": "upcoming"
+  },
+  {
+    "id": 34,
+    "teams": "德国 vs 象牙海岸",
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "date": "6月21日",
+    "time": "04:00",
+    "group": "E",
+    "status": "upcoming"
+  },
+  {
+    "id": 35,
+    "teams": "厄瓜多尔 vs 库拉索岛",
+    "venue": "Raymond James Stadium, Tampa",
+    "date": "6月21日",
+    "time": "08:00",
+    "group": "E",
+    "status": "upcoming"
+  },
+  {
+    "id": 36,
+    "teams": "突尼斯 vs 日本",
+    "venue": "BMO Field, Toronto",
+    "date": "6月21日",
+    "time": "12:00",
+    "group": "F",
+    "status": "upcoming"
+  },
+  {
+    "id": 37,
+    "teams": "西班牙 vs 沙特阿拉伯",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "6月22日",
+    "time": "00:00",
+    "group": "H",
+    "status": "upcoming"
+  },
+  {
+    "id": 38,
+    "teams": "比利时 vs 伊朗",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "6月22日",
+    "time": "03:00",
+    "group": "G",
+    "status": "upcoming"
+  },
+  {
+    "id": 39,
+    "teams": "乌拉圭 vs 佛得角",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "6月22日",
+    "time": "06:00",
+    "group": "H",
+    "status": "upcoming"
+  },
+  {
+    "id": 40,
+    "teams": "新西兰 vs 埃及",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "6月22日",
+    "time": "09:00",
+    "group": "G",
+    "status": "upcoming"
+  },
+  {
+    "id": 41,
+    "teams": "阿根廷 vs 奥地利",
+    "venue": "NRG Stadium, Houston",
+    "date": "6月23日",
+    "time": "01:00",
+    "group": "J",
+    "status": "upcoming"
+  },
+  {
+    "id": 42,
+    "teams": "法国 vs 伊拉克",
+    "venue": "Estadio Azteca, Mexico City",
+    "date": "6月23日",
+    "time": "05:00",
+    "group": "I",
+    "status": "upcoming"
+  },
+  {
+    "id": 43,
+    "teams": "挪威 vs 塞内加尔",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "6月23日",
+    "time": "08:00",
+    "group": "I",
+    "status": "upcoming"
+  },
+  {
+    "id": 44,
+    "teams": "约旦 vs 阿尔及利亚",
+    "venue": "BC Place, Vancouver",
+    "date": "6月23日",
+    "time": "11:00",
+    "group": "J",
+    "status": "upcoming"
+  },
+  {
+    "id": 45,
+    "teams": "葡萄牙 vs 乌兹别克斯坦",
+    "venue": "Lumen Field, Seattle",
+    "date": "6月24日",
+    "time": "01:00",
+    "group": "K",
+    "status": "upcoming"
+  },
+  {
+    "id": 46,
+    "teams": "英格兰 vs 加纳",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "6月24日",
+    "time": "04:00",
+    "group": "L",
+    "status": "upcoming"
+  },
+  {
+    "id": 47,
+    "teams": "巴拿马 vs 克罗地亚",
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "date": "6月24日",
+    "time": "07:00",
+    "group": "L",
+    "status": "upcoming"
+  },
+  {
+    "id": 48,
+    "teams": "哥伦比亚 vs 刚果民主共和国",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "date": "6月24日",
+    "time": "10:00",
+    "group": "K",
+    "status": "upcoming"
+  },
+  {
+    "id": 49,
+    "teams": "瑞士 vs 加拿大",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "6月25日",
+    "time": "03:00",
+    "group": "B",
+    "status": "upcoming"
+  },
+  {
+    "id": 50,
+    "teams": "波斯尼亚和黑塞哥维那 vs 卡塔尔",
+    "venue": "Gillette Stadium, Foxborough",
+    "date": "6月25日",
+    "time": "03:00",
+    "group": "B",
+    "status": "upcoming"
+  },
+  {
+    "id": 51,
+    "teams": "苏格兰 vs 巴西",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "6月25日",
+    "time": "06:00",
+    "group": "C",
+    "status": "upcoming"
+  },
+  {
+    "id": 52,
+    "teams": "摩洛哥 vs 海地",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "6月25日",
+    "time": "06:00",
+    "group": "C",
+    "status": "upcoming"
+  },
+  {
+    "id": 53,
+    "teams": "捷克 vs 墨西哥",
+    "venue": "MetLife Stadium, New York/New Jersey",
+    "date": "6月25日",
+    "time": "09:00",
+    "group": "A",
+    "status": "upcoming"
+  },
+  {
+    "id": 54,
+    "teams": "南非 vs 韩国",
+    "venue": "BMO Field, Toronto",
+    "date": "6月25日",
+    "time": "09:00",
+    "group": "A",
+    "status": "upcoming"
+  },
+  {
+    "id": 55,
+    "teams": "库拉索岛 vs 象牙海岸",
+    "venue": "Estadio Azteca, Mexico City",
+    "date": "6月26日",
+    "time": "04:00",
+    "group": "E",
+    "status": "upcoming"
+  },
+  {
+    "id": 56,
+    "teams": "厄瓜多尔 vs 德国",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "6月26日",
+    "time": "04:00",
+    "group": "E",
+    "status": "upcoming"
+  },
+  {
+    "id": 57,
+    "teams": "日本 vs 瑞典",
+    "venue": "NRG Stadium, Houston",
+    "date": "6月26日",
+    "time": "07:00",
+    "group": "F",
+    "status": "upcoming"
+  },
+  {
+    "id": 58,
+    "teams": "突尼斯 vs 荷兰",
+    "venue": "Raymond James Stadium, Tampa",
+    "date": "6月26日",
+    "time": "07:00",
+    "group": "F",
+    "status": "upcoming"
+  },
+  {
+    "id": 59,
+    "teams": "土耳其 vs 美国",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "6月26日",
+    "time": "10:00",
+    "group": "D",
+    "status": "upcoming"
+  },
+  {
+    "id": 60,
+    "teams": "巴拉圭 vs 澳大利亚",
+    "venue": "BC Place, Vancouver",
+    "date": "6月26日",
+    "time": "10:00",
+    "group": "D",
+    "status": "upcoming"
+  },
+  {
+    "id": 61,
+    "teams": "挪威 vs 法国",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "6月27日",
+    "time": "03:00",
+    "group": "I",
+    "status": "upcoming"
+  },
+  {
+    "id": 62,
+    "teams": "塞内加尔 vs 伊拉克",
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "date": "6月27日",
+    "time": "03:00",
+    "group": "I",
+    "status": "upcoming"
+  },
+  {
+    "id": 63,
+    "teams": "乌拉圭 vs 西班牙",
+    "venue": "Arrowhead Stadium, Kansas City",
+    "date": "6月27日",
+    "time": "08:00",
+    "group": "H",
+    "status": "upcoming"
+  },
+  {
+    "id": 64,
+    "teams": "佛得角 vs 沙特阿拉伯",
+    "venue": "Lumen Field, Seattle",
+    "date": "6月27日",
+    "time": "08:00",
+    "group": "H",
+    "status": "upcoming"
+  },
+  {
+    "id": 65,
+    "teams": "埃及 vs 伊朗",
+    "venue": "Gillette Stadium, Foxborough",
+    "date": "6月27日",
+    "time": "11:00",
+    "group": "G",
+    "status": "upcoming"
+  },
+  {
+    "id": 66,
+    "teams": "新西兰 vs 比利时",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "6月27日",
+    "time": "11:00",
+    "group": "G",
+    "status": "upcoming"
+  },
+  {
+    "id": 67,
+    "teams": "巴拿马 vs 英格兰",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "6月28日",
+    "time": "05:00",
+    "group": "L",
+    "status": "upcoming"
+  },
+  {
+    "id": 68,
+    "teams": "克罗地亚 vs 加纳",
+    "venue": "Estadio Azteca, Mexico City",
+    "date": "6月28日",
+    "time": "05:00",
+    "group": "L",
+    "status": "upcoming"
+  },
+  {
+    "id": 69,
+    "teams": "刚果民主共和国 vs 乌兹别克斯坦",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "6月28日",
+    "time": "07:30",
+    "group": "K",
+    "status": "upcoming"
+  },
+  {
+    "id": 70,
+    "teams": "哥伦比亚 vs 葡萄牙",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "6月28日",
+    "time": "07:30",
+    "group": "K",
+    "status": "upcoming"
+  },
+  {
+    "id": 71,
+    "teams": "约旦 vs 阿根廷",
+    "venue": "NRG Stadium, Houston",
+    "date": "6月28日",
+    "time": "10:00",
+    "group": "J",
+    "status": "upcoming"
+  },
+  {
+    "id": 72,
+    "teams": "阿尔及利亚 vs 奥地利",
+    "venue": "Raymond James Stadium, Tampa",
+    "date": "6月28日",
+    "time": "10:00",
+    "group": "J",
+    "status": "upcoming"
+  },
+  {
+    "id": 73,
+    "teams": "2A vs 2B",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "6月29日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 74,
+    "teams": "1C vs 2F",
+    "venue": "Lumen Field, Seattle",
+    "date": "6月30日",
+    "time": "01:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 75,
+    "teams": "1E vs 3A/3B/3C/3D/3F",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "6月30日",
+    "time": "04:30",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 76,
+    "teams": "1F vs 2C",
+    "venue": "BMO Field, Toronto",
+    "date": "6月30日",
+    "time": "09:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 77,
+    "teams": "2E vs 2I",
+    "venue": "NRG Stadium, Houston",
+    "date": "7月1日",
+    "time": "01:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 78,
+    "teams": "1I vs 3C/3D/3F/3G/3H",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "7月1日",
+    "time": "05:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 79,
+    "teams": "1A vs 3C/3E/3F/3H/3I",
+    "venue": "MetLife Stadium, New York/New Jersey",
+    "date": "7月1日",
+    "time": "09:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 80,
+    "teams": "1L vs 3E/3H/3I/3J/3K",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "7月2日",
+    "time": "00:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 81,
+    "teams": "1G (World) vs 3A/3E/3H/3I/3J",
+    "venue": "Gillette Stadium, Foxborough",
+    "date": "7月2日",
+    "time": "04:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 82,
+    "teams": "1D vs 3B/3E/3F/3I/3J",
+    "venue": "BC Place, Vancouver",
+    "date": "7月2日",
+    "time": "08:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 83,
+    "teams": "1H (World) vs 2J",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "7月3日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 84,
+    "teams": "2K vs 2L",
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "date": "7月3日",
+    "time": "07:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 85,
+    "teams": "1B vs 3E/3F/3G/3I/3J",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "7月3日",
+    "time": "11:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 86,
+    "teams": "2D vs 2G (World)",
+    "venue": "NRG Stadium, Houston",
+    "date": "7月4日",
+    "time": "02:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 87,
+    "teams": "1J vs 2H (World)",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "7月4日",
+    "time": "06:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 88,
+    "teams": "1K vs 3D/3E/3I/3J/3L",
+    "venue": "Raymond James Stadium, Tampa",
+    "date": "7月4日",
+    "time": "09:30",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 89,
+    "teams": "W73 vs W75",
+    "venue": "Lumen Field, Seattle",
+    "date": "7月5日",
+    "time": "01:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 90,
+    "teams": "W74 vs W77",
+    "venue": "Estadio Azteca, Mexico City",
+    "date": "7月5日",
+    "time": "05:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 91,
+    "teams": "W76 vs W78",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "7月6日",
+    "time": "04:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 92,
+    "teams": "W79 vs W80",
+    "venue": "MetLife Stadium, New York/New Jersey",
+    "date": "7月6日",
+    "time": "08:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 93,
+    "teams": "W83 vs W84",
+    "venue": "NRG Stadium, Houston",
+    "date": "7月7日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 94,
+    "teams": "W81 vs W82",
+    "venue": "Gillette Stadium, Foxborough",
+    "date": "7月7日",
+    "time": "08:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 95,
+    "teams": "W86 vs W88",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "7月8日",
+    "time": "00:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 96,
+    "teams": "W85 vs W87",
+    "venue": "Nissan Stadium, Nashville",
+    "date": "7月8日",
+    "time": "04:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 97,
+    "teams": "W89 vs W90",
+    "venue": "SoFi Stadium, Los Angeles",
+    "date": "7月10日",
+    "time": "04:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 98,
+    "teams": "W93 vs W94",
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "date": "7月11日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 99,
+    "teams": "W91 vs W92",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "7月12日",
+    "time": "05:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 100,
+    "teams": "W95 vs W96",
+    "venue": "Raymond James Stadium, Tampa",
+    "date": "7月12日",
+    "time": "09:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 101,
+    "teams": "W97 vs W98",
+    "venue": "NRG Stadium, Houston",
+    "date": "7月15日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 102,
+    "teams": "W99 vs W100",
+    "venue": "AT&T Stadium, Dallas",
+    "date": "7月16日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 103,
+    "teams": "L101 vs L102",
+    "venue": "Levi's Stadium, Santa Clara",
+    "date": "7月19日",
+    "time": "05:00",
+    "group": "",
+    "status": "upcoming"
+  },
+  {
+    "id": 104,
+    "teams": "W101 vs W102",
+    "venue": "Hard Rock Stadium, Miami",
+    "date": "7月20日",
+    "time": "03:00",
+    "group": "",
+    "status": "upcoming"
+  }
+]
